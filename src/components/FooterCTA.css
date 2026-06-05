@@ -1,0 +1,43 @@
+.footer-cta {
+  padding-top: var(--spacing-xxl);
+  padding-bottom: var(--spacing-xxl);
+  text-align: center;
+}
+
+.cta-headline {
+  font-size: 80px;
+  line-height: 1.1;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.pill-highlight {
+  display: inline-block;
+  background-color: var(--color-accent-green);
+  padding: 0 32px;
+  border-radius: 100px;
+  color: var(--color-text-main);
+}
+
+@media (max-width: 992px) {
+  .cta-headline {
+    font-size: 56px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-cta {
+    padding-top: var(--spacing-xl);
+    padding-bottom: var(--spacing-xl);
+  }
+  
+  .cta-headline {
+    font-size: 40px;
+  }
+  
+  .pill-highlight {
+    padding: 0 16px;
+  }
+}

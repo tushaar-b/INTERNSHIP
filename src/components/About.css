@@ -1,0 +1,153 @@
+.about-section {
+  padding: 100px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.about-content:not(:last-child) {
+  margin-bottom: 120px;
+}
+
+.about-image-wrapper {
+  position: relative;
+}
+
+.about-image-circle {
+  width: 100%;
+  max-width: 480px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  overflow: hidden;
+  position: relative;
+  z-index: 2;
+}
+
+.about-image-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Red triangles */
+.about-triangle {
+  position: absolute;
+  z-index: 1;
+  width: 0;
+  height: 0;
+}
+
+.about-triangle-top {
+  top: -20px;
+  left: 30px;
+  border-left: 50px solid transparent;
+  border-right: 50px solid transparent;
+  border-bottom: 86px solid var(--color-accent-pink);
+}
+
+.about-triangle-bottom {
+  bottom: -10px;
+  right: 60px;
+  border-left: 70px solid transparent;
+  border-right: 70px solid transparent;
+  border-top: 120px solid var(--color-accent-pink);
+  z-index: 3;
+}
+
+/* Decorative red wavy line */
+.about-decorative-line {
+  position: absolute;
+  top: -60px;
+  right: -100px;
+  width: 500px;
+  z-index: 0;
+  opacity: 0.5;
+}
+
+.about-text-content {
+  position: relative;
+  z-index: 2;
+}
+
+.about-title {
+  font-family: var(--font-heading);
+  font-size: clamp(36px, 5vw, 56px);
+  line-height: 1.1;
+  font-weight: 400;
+  margin-bottom: 28px;
+}
+
+.about-description {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--color-text-muted);
+  margin-bottom: 32px;
+  max-width: 500px;
+}
+
+.read-more-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--color-text-main);
+  transition: gap 0.3s ease;
+}
+
+.read-more-link:hover {
+  opacity: 1;
+  gap: 16px;
+}
+
+.arrow-line {
+  display: inline-block;
+  width: 100px;
+  height: 1px;
+  background-color: var(--color-text-main);
+  transition: width 0.3s ease;
+}
+
+.read-more-link:hover .arrow-line {
+  width: 130px;
+}
+
+@media (max-width: 992px) {
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .about-image-circle {
+    max-width: 360px;
+    margin: 0 auto;
+  }
+
+  .about-triangle-top {
+    border-left-width: 35px;
+    border-right-width: 35px;
+    border-bottom-width: 60px;
+  }
+
+  .about-triangle-bottom {
+    border-left-width: 50px;
+    border-right-width: 50px;
+    border-top-width: 86px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-section {
+    padding: 60px 0;
+  }
+
+  .about-title {
+    font-size: 32px;
+  }
+}
